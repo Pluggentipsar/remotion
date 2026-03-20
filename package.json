@@ -1,0 +1,31 @@
+{
+  "name": "sett-promo",
+  "version": "1.0.0",
+  "description": "SETT-mässan promo video: Vibecoding för lärare",
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts",
+    "build": "npx remotion render src/index.ts SETTPromo out/sett-promo.mp4",
+    "preview": "npx remotion preview src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.438",
+    "@remotion/google-fonts": "^4.0.438",
+    "@remotion/layout-utils": "^4.0.438",
+    "@remotion/noise": "^4.0.438",
+    "@remotion/paths": "^4.0.438",
+    "@remotion/shapes": "^4.0.438",
+    "@remotion/transitions": "^4.0.438",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.438"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  }
+}
